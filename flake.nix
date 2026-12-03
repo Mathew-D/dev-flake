@@ -53,6 +53,7 @@
             pkgs.libxrandr
             pkgs.libxkbcommon
             pkgs.libva
+            pkgs.openssl 
           ];
 
           shellHook = ''
